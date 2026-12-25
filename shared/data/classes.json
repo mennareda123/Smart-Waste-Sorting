@@ -1,5 +1,13 @@
 {
-  "classes": ["cardboard", "glass", "metal", "organic", "paper", "plastic", "trash"],
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "organic",
+    "paper",
+    "plastic",
+    "trash"
+  ],
   "source": "Garbage Classification 12 folders mapped to 7 classes: biological->organic, brown-glass/green-glass/white-glass->glass",
   "order_rule": "alphabetical, which is the order torchvision ImageFolder assigns, so index i is classes[i] in every model",
   "frozen": true,
