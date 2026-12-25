@@ -1,0 +1,18 @@
+# The single place that says which model the app uses.
+# MennaTullah sets active_model after the comparison. Hafsa's app reads this file
+# and never hard-codes a model path.
+
+active_model: resnet50          # custom_cnn | vgg16 | resnet50 | densenet121
+
+# Paths are relative to the repository root. Nothing here is a full disk path.
+models_dir: shared/models       # weights: {models_dir}/{active_model}/best.pt
+predictions_dir: shared/predictions
+splits_dir: shared/data/splits
+classes_file: shared/data/classes.json
+detections_dir: shared/detections
+dataset_root: data/processed    # the prepared image bundle from Hafsa
+
+# Shared settings: same for all four classifiers (see TEAM_HANDOFF.md section 6).
+image_size: 224
+batch_size: 32
+seed: 42

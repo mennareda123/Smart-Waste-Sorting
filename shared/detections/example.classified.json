@@ -1,0 +1,15 @@
+{
+  "image_id": "example",
+  "image_path": "test/images/taco_00042.jpg",
+  "width": 1280,
+  "height": 960,
+  "model": "yolov8n",
+  "conf_threshold": 0.25,
+  "classifier_model": "resnet50",
+  "detections": [
+    {"class_id": 0, "class_name": "waste", "score": 0.91, "box": [120.5, 88.0, 402.0, 355.5],
+     "classifier": {"model": "resnet50", "predicted": "plastic", "confidence": 0.88}},
+    {"class_id": 0, "class_name": "waste", "score": 0.63, "box": [700.0, 410.0, 915.5, 640.0],
+     "classifier": {"model": "resnet50", "predicted": "glass", "confidence": 0.74}}
+  ]
+}

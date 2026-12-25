@@ -1,0 +1,15 @@
+# Everything the six parts need. Install from the repository root:
+#     pip install -r requirements-all.txt
+# Only your own part:
+#     pip install -r hafsa/requirements.txt
+# -r paths are resolved relative to this file, so run pip from the root.
+
+-r hafsa/requirements.txt
+-r shahd/requirements.txt
+-r salma/requirements.txt
+-r manar/requirements.txt
+-r mennatullah/requirements.txt
+-r mai/requirements.txt
+
+# the contract tests in shared/tests
+pytest>=8.0.0,<9.0.0

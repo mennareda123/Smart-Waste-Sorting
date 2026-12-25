@@ -1,0 +1,54 @@
+# ---- datasets (never committed; shared through Drive) ----
+/data/
+*.zip
+*.tar
+*.tar.gz
+
+# ---- weights and exported models ----
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.tflite
+/shared/models/*/best.pt
+
+# ---- training runs and logs ----
+runs/
+wandb/
+lightning_logs/
+*.log
+/tensorboard/
+
+# ---- checkpoints ----
+/checkpoints/
+checkpoint_*.pth
+
+# ---- environments ----
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- notebooks ----
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+*.nbconvert.ipynb
+
+# ---- secrets ----
+kaggle.json
+.streamlit/secrets.toml
+
+# ---- editors and OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

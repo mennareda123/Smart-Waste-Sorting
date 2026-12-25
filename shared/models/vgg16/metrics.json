@@ -1,0 +1,23 @@
+{
+  "model": "vgg16",
+  "params": null,
+  "epochs": null,
+  "batch_size": 32,
+  "learning_rate": null,
+  "optimizer": null,
+  "augmentation": null,
+  "best_val_macro_f1": null,
+  "test_accuracy": null,
+  "test_macro_f1": null,
+  "per_class_f1": {
+    "cardboard": null,
+    "glass": null,
+    "metal": null,
+    "organic": null,
+    "paper": null,
+    "plastic": null,
+    "trash": null
+  },
+  "training_minutes": null,
+  "notes": ""
+}
