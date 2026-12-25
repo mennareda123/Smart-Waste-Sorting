@@ -1,0 +1,4 @@
+augmentation,val_macro_f1
+Basic,0.8456
+Medium,0.8257
+Advanced,0.8205

@@ -1,23 +1,23 @@
 {
   "model": "resnet50",
-  "params": null,
-  "epochs": null,
+  "params": 14343,
+  "epochs": 12,
   "batch_size": 32,
-  "learning_rate": null,
-  "optimizer": null,
-  "augmentation": null,
-  "best_val_macro_f1": null,
-  "test_accuracy": null,
-  "test_macro_f1": null,
+  "learning_rate": 0.0003,
+  "optimizer": "AdamW(weight_decay=0.0001)",
+  "augmentation": "flip",
+  "best_val_macro_f1": 0.8797,
+  "test_accuracy": 0.8439,
+  "test_macro_f1": 0.8472,
   "per_class_f1": {
-    "cardboard": null,
-    "glass": null,
-    "metal": null,
-    "organic": null,
-    "paper": null,
-    "plastic": null,
-    "trash": null
+    "cardboard": 0.8623,
+    "glass": 0.9056,
+    "metal": 0.7692,
+    "organic": 0.9669,
+    "paper": 0.8302,
+    "plastic": 0.7961,
+    "trash": 0.8
   },
-  "training_minutes": null,
-  "notes": ""
+  "training_minutes": 6.6,
+  "notes": "ResNet50 with ImageNet weights, all layers frozen except the final linear layer, early stopping on validation macro F1"
 }
