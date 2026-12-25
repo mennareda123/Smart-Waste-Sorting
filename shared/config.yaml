@@ -2,7 +2,7 @@
 # MennaTullah sets active_model after the comparison. Hafsa's app reads this file
 # and never hard-codes a model path.
 
-active_model: resnet50          # custom_cnn | vgg16 | resnet50 | densenet121
+active_model: densenet121          # custom_cnn | vgg16 | resnet50 | densenet121
 
 # Paths are relative to the repository root. Nothing here is a full disk path.
 models_dir: shared/models       # weights: {models_dir}/{active_model}/best.pt
