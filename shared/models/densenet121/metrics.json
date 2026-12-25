@@ -1,23 +1,23 @@
 {
   "model": "densenet121",
-  "params": null,
-  "epochs": null,
+  "params": 6961031,
+  "epochs": 8,
   "batch_size": 32,
-  "learning_rate": null,
-  "optimizer": null,
-  "augmentation": null,
-  "best_val_macro_f1": null,
-  "test_accuracy": null,
-  "test_macro_f1": null,
+  "learning_rate": 0.0001,
+  "optimizer": "AdamW(weight_decay=0.0001)",
+  "augmentation": "flip + rotation15 + jitter(0.2,0.2)",
+  "best_val_macro_f1": 0.8955,
+  "test_accuracy": 0.8874,
+  "test_macro_f1": 0.8906,
   "per_class_f1": {
-    "cardboard": null,
-    "glass": null,
-    "metal": null,
-    "organic": null,
-    "paper": null,
-    "plastic": null,
-    "trash": null
+    "cardboard": 0.8928,
+    "glass": 0.9513,
+    "metal": 0.8527,
+    "organic": 0.9832,
+    "paper": 0.8777,
+    "plastic": 0.8342,
+    "trash": 0.8425
   },
-  "training_minutes": null,
-  "notes": ""
+  "training_minutes": 6.1,
+  "notes": "DenseNet121 with ImageNet weights, whole network fine-tuned, early stopping on validation macro F1"
 }
