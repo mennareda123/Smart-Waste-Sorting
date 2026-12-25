@@ -1,23 +1,23 @@
 {
   "model": "vgg16",
-  "params": null,
-  "epochs": null,
+  "params": 119574535,
+  "epochs": 11,
   "batch_size": 32,
-  "learning_rate": null,
-  "optimizer": null,
-  "augmentation": null,
-  "best_val_macro_f1": null,
-  "test_accuracy": null,
-  "test_macro_f1": null,
+  "learning_rate": 0.001,
+  "optimizer": "AdamW(weight_decay=0.0001)",
+  "augmentation": "flip + rotation15 + jitter(0.2,0.2)",
+  "best_val_macro_f1": 0.8434,
+  "test_accuracy": 0.7938,
+  "test_macro_f1": 0.8066,
   "per_class_f1": {
-    "cardboard": null,
-    "glass": null,
-    "metal": null,
-    "organic": null,
-    "paper": null,
-    "plastic": null,
-    "trash": null
+    "cardboard": 0.8563,
+    "glass": 0.8404,
+    "metal": 0.6997,
+    "organic": 0.945,
+    "paper": 0.8056,
+    "plastic": 0.7184,
+    "trash": 0.7805
   },
-  "training_minutes": null,
-  "notes": ""
+  "training_minutes": 9.6,
+  "notes": "VGG16 with ImageNet weights, convolutional features frozen, classifier head only, early stopping on validation macro F1"
 }
