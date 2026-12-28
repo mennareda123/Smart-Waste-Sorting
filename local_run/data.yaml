@@ -1,0 +1,8 @@
+# TACO, one class: waste. Boxes are [cx, cy, w, h] normalised.
+path: .
+train: images/train
+val: images/val
+test: images/test
+nc: 1
+names:
+  0: waste

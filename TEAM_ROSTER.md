@@ -9,7 +9,7 @@ Six people, one per role. Add the GitHub handles before inviting anyone in `SETU
 | Salma | | `salma/` | VGG16 and Grad-CAM |
 | Manar | | `manar/` | ResNet50 and augmentation |
 | MennaTullah | | `mennatullah/` | DenseNet121 and comparison |
-| Mai | | `mai/` | YOLOv8 and dashboard |
+| Mai | | `mai/` | YOLO26n and dashboard |
 
 Each folder is the person who owns it; the part they own is in the table above.
 
@@ -68,9 +68,9 @@ Each folder is the person who owns it; the part they own is in the table above.
 
 **Done when:** the comparison table is built by a script from the shared files only, the best model is set in the config, and each detection carries a predicted waste type.
 
-## Mai - YOLOv8 and dashboard
+## Mai - YOLO26n and dashboard
 
-**Part:** train YOLOv8 on TACO so one photo can yield several boxes, and build the dashboard of what was sorted.
+**Part:** train YOLO26n on TACO so one photo can yield several boxes, and build the dashboard of what was sorted.
 
 **Produces:** `data/yolo/` consumer, `shared/detections/{image_id}.json`, the dashboard, and the detection statistics for the report.
 

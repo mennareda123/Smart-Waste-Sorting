@@ -1,0 +1,107 @@
+{
+  "image_id": "taco_00973",
+  "image_path": "test/images/taco_00973.jpg",
+  "width": 2448,
+  "height": 3264,
+  "model": "yolo26n",
+  "conf_threshold": 0.25,
+  "classifier_model": "densenet121",
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.5972,
+      "box": [
+        980.3,
+        2345.3,
+        1266.1,
+        2679.6
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "plastic",
+        "confidence": 0.9867
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.4041,
+      "box": [
+        1649.4,
+        1271.0,
+        1788.8,
+        1344.3
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "trash",
+        "confidence": 0.6036
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.3899,
+      "box": [
+        415.9,
+        917.2,
+        474.4,
+        967.0
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "plastic",
+        "confidence": 0.7273
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.3863,
+      "box": [
+        1249.1,
+        1093.6,
+        1424.6,
+        1302.6
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "plastic",
+        "confidence": 0.9483
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.3102,
+      "box": [
+        1310.6,
+        1089.9,
+        1420.1,
+        1254.7
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "plastic",
+        "confidence": 0.7262
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.2645,
+      "box": [
+        1701.4,
+        1515.7,
+        1770.3,
+        1622.3
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "plastic",
+        "confidence": 0.9198
+      }
+    }
+  ]
+}

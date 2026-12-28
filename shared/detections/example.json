@@ -3,7 +3,7 @@
   "image_path": "test/images/taco_00042.jpg",
   "width": 1280,
   "height": 960,
-  "model": "yolov8n",
+  "model": "YOLO26nn",
   "conf_threshold": 0.25,
   "detections": [
     {"class_id": 0, "class_name": "waste", "score": 0.91, "box": [120.5, 88.0, 402.0, 355.5]},

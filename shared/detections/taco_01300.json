@@ -1,0 +1,43 @@
+{
+  "image_id": "taco_01300",
+  "image_path": "test/images/taco_01300.jpg",
+  "width": 3264,
+  "height": 2448,
+  "model": "yolo26n",
+  "conf_threshold": 0.25,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.5723,
+      "box": [
+        1591.2,
+        840.7,
+        1840.9,
+        1061.2
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.5398,
+      "box": [
+        1638.4,
+        933.5,
+        1840.6,
+        1059.2
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.2685,
+      "box": [
+        1503.5,
+        1264.2,
+        1576.9,
+        1335.5
+      ]
+    }
+  ]
+}

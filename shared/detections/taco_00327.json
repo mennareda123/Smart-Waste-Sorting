@@ -1,0 +1,76 @@
+{
+  "image_id": "taco_00327",
+  "image_path": "test/images/taco_00327.jpg",
+  "width": 2988,
+  "height": 5312,
+  "model": "yolo26n",
+  "conf_threshold": 0.25,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.8487,
+      "box": [
+        1360.5,
+        1939.8,
+        1686.4,
+        2213.8
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.669,
+      "box": [
+        1522.7,
+        3342.9,
+        1956.9,
+        3840.0
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.5324,
+      "box": [
+        1746.0,
+        3098.8,
+        1886.5,
+        3157.3
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.3293,
+      "box": [
+        2544.5,
+        3728.1,
+        2656.9,
+        3865.7
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.2914,
+      "box": [
+        1313.6,
+        2906.2,
+        1434.6,
+        2969.9
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.2811,
+      "box": [
+        1386.9,
+        2290.8,
+        1434.2,
+        2400.0
+      ]
+    }
+  ]
+}

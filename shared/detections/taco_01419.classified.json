@@ -1,0 +1,10 @@
+{
+  "image_id": "taco_01419",
+  "image_path": "test/images/taco_01419.jpg",
+  "width": 3264,
+  "height": 2448,
+  "model": "yolo26n",
+  "conf_threshold": 0.25,
+  "classifier_model": "densenet121",
+  "detections": []
+}

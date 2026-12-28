@@ -1,0 +1,75 @@
+{
+  "image_id": "taco_01487",
+  "image_path": "test/images/taco_01487.jpg",
+  "width": 1824,
+  "height": 4000,
+  "model": "yolo26n",
+  "conf_threshold": 0.25,
+  "classifier_model": "densenet121",
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.7197,
+      "box": [
+        688.8,
+        1992.4,
+        810.4,
+        2090.8
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "plastic",
+        "confidence": 0.9654
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.7085,
+      "box": [
+        938.3,
+        1851.5,
+        1029.1,
+        1940.8
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "plastic",
+        "confidence": 0.9695
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.6096,
+      "box": [
+        540.4,
+        2291.2,
+        636.3,
+        2403.4
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "plastic",
+        "confidence": 0.597
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.5157,
+      "box": [
+        195.1,
+        1525.5,
+        349.7,
+        1685.9
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "trash",
+        "confidence": 0.8873
+      }
+    }
+  ]
+}

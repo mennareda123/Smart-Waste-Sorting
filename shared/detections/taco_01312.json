@@ -1,0 +1,21 @@
+{
+  "image_id": "taco_01312",
+  "image_path": "test/images/taco_01312.jpg",
+  "width": 2448,
+  "height": 3264,
+  "model": "yolo26n",
+  "conf_threshold": 0.25,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.9056,
+      "box": [
+        969.2,
+        1253.1,
+        1362.7,
+        1580.0
+      ]
+    }
+  ]
+}

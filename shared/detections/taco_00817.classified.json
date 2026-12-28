@@ -1,0 +1,43 @@
+{
+  "image_id": "taco_00817",
+  "image_path": "test/images/taco_00817.jpg",
+  "width": 2448,
+  "height": 3264,
+  "model": "yolo26n",
+  "conf_threshold": 0.25,
+  "classifier_model": "densenet121",
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.912,
+      "box": [
+        1140.2,
+        1672.5,
+        2025.2,
+        2529.0
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "cardboard",
+        "confidence": 0.9219
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.9068,
+      "box": [
+        431.9,
+        670.3,
+        1548.9,
+        1670.8
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "paper",
+        "confidence": 0.6529
+      }
+    }
+  ]
+}

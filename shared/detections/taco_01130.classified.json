@@ -1,0 +1,27 @@
+{
+  "image_id": "taco_01130",
+  "image_path": "test/images/taco_01130.jpg",
+  "width": 3264,
+  "height": 2448,
+  "model": "yolo26n",
+  "conf_threshold": 0.25,
+  "classifier_model": "densenet121",
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.8936,
+      "box": [
+        805.8,
+        1128.4,
+        1420.8,
+        1744.9
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "plastic",
+        "confidence": 0.9989
+      }
+    }
+  ]
+}
