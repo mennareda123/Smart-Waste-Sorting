@@ -1,0 +1,15 @@
+{
+  "model": "yolo26n",
+  "task": "object detection, one class: waste",
+  "dataset": "TACO in YOLO format: 1050 train / 225 val / 225 test photos",
+  "epochs": 30,
+  "batch_size": 16,
+  "imgsz": 640,
+  "conf_threshold": 0.25,
+  "val_map50": 0.475,
+  "val_map50_95": 0.3218,
+  "test_map50": 0.5272,
+  "test_map50_95": 0.3645,
+  "training_minutes": 17.4,
+  "notes": "YOLO26n, COCO weights, fine-tuned on TACO with one class. The waste type comes from the DenseNet121 classifier, not from the detector."
+}

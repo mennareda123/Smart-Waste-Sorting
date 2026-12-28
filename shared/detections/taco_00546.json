@@ -1,0 +1,9 @@
+{
+  "image_id": "taco_00546",
+  "image_path": "test/images/taco_00546.jpg",
+  "width": 3024,
+  "height": 4032,
+  "model": "yolo26n",
+  "conf_threshold": 0.25,
+  "detections": []
+}

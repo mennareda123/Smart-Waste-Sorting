@@ -7,7 +7,7 @@ The repository starts empty. Everything in this scaffold is dropped in at the fi
 ## 1. Create the repository
 
 1. Go to <https://github.com/new>.
-2. Owner: your account. Name: `Smart-Waste-Sorting`. Description: "Waste classification and detection: custom CNN, VGG16, ResNet50, DenseNet121, YOLOv8."
+2. Owner: your account. Name: `Smart-Waste-Sorting`. Description: "Waste classification and detection: custom CNN, VGG16, ResNet50, DenseNet121, YOLO26n."
 3. Visibility: **Private** while the project is running. A public repository makes the datasets and the report public too, and the university may not want that.
 4. Do **not** tick "Add a README file", `.gitignore` or a license. The scaffold already has a README and a `.gitignore`, and a pre-made one causes a merge on the first push.
 5. Create repository.
@@ -75,7 +75,7 @@ Every branch is `<name>-short-topic`, using the folder name from [TEAM_ROSTER.md
 | Salma | `salma/` | `salma-gradcam` |
 | Manar | `manar/` | `manar-augmentation` |
 | MennaTullah | `mennatullah/` | `mennatullah-comparison` |
-| Mai | `mai/` | `mai-yolov8` |
+| Mai | `mai/` | `mai-YOLO26n` |
 
 Short topic, hyphens, no spaces, no uppercase. One branch per task; when a branch is merged, delete it and start the next one from a fresh `main`.
 

@@ -1,0 +1,107 @@
+{
+  "image_id": "taco_00704",
+  "image_path": "test/images/taco_00704.jpg",
+  "width": 2448,
+  "height": 3264,
+  "model": "yolo26n",
+  "conf_threshold": 0.25,
+  "classifier_model": "densenet121",
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.5934,
+      "box": [
+        1342.8,
+        1180.6,
+        1392.8,
+        1228.4
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "plastic",
+        "confidence": 0.7415
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.5895,
+      "box": [
+        1219.0,
+        1709.5,
+        1260.9,
+        1746.7
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "metal",
+        "confidence": 0.6196
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.4825,
+      "box": [
+        1235.4,
+        1133.1,
+        1274.4,
+        1233.3
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "metal",
+        "confidence": 0.6518
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.4608,
+      "box": [
+        1270.8,
+        1773.5,
+        1503.2,
+        1919.2
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "trash",
+        "confidence": 0.3086
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.3106,
+      "box": [
+        1509.9,
+        1719.9,
+        1555.7,
+        1746.4
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "trash",
+        "confidence": 0.6839
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.3101,
+      "box": [
+        1439.7,
+        207.5,
+        1473.0,
+        230.3
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "glass",
+        "confidence": 0.4165
+      }
+    }
+  ]
+}

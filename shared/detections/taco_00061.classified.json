@@ -1,0 +1,27 @@
+{
+  "image_id": "taco_00061",
+  "image_path": "test/images/taco_00061.jpg",
+  "width": 2448,
+  "height": 3264,
+  "model": "yolo26n",
+  "conf_threshold": 0.25,
+  "classifier_model": "densenet121",
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "waste",
+      "score": 0.9121,
+      "box": [
+        979.3,
+        1399.6,
+        1467.4,
+        1857.0
+      ],
+      "classifier": {
+        "model": "densenet121",
+        "predicted": "metal",
+        "confidence": 0.6757
+      }
+    }
+  ]
+}

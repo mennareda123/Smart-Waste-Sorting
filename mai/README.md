@@ -1,4 +1,4 @@
-# mai - YOLOv8 and dashboard
+# mai - YOLO26n and dashboard
 
 You own the part that finds things, and the part that counts them.
 
@@ -15,7 +15,7 @@ The classifier answers "what is this". You answer "there are three of them, here
 | weights | `runs/` or `weights/` | gitignored |
 | a section for the report | `report_section.md` | mAP, precision/recall, what YOLO missed |
 
-## Training YOLOv8
+## Training YOLO26n
 
 Hafsa gives you `data/yolo/` with `images/{train,val,test}`, `labels/{train,val,test}` and a `data.yaml`:
 
@@ -31,7 +31,7 @@ names:
 
 One class, `waste`, because what kind of waste it is comes from the classifier. The notebook exported it this way, and it is the right call: TACO's 60 categories map unevenly onto the 7 classes, and a detector trained on 60 thin categories is worse at finding objects than one trained on "waste".
 
-- Start from `yolov8n.pt`, 50-100 epochs, `imgsz=640`. Adjust from there and record what you used.
+- Start from `YOLO26nn.pt`, 50-100 epochs, `imgsz=640`. Adjust from there and record what you used.
 - Report mAP50, mAP50-95, precision and recall on the val split, and the per-class-free confusion you would expect with one class: missed objects and false boxes.
 - Do not touch `data/yolo/`'s split. It is Hafsa's, and it is the detection counterpart of the frozen classifier split.
 
