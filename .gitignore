@@ -52,3 +52,6 @@ kaggle.json
 .idea/
 .DS_Store
 Thumbs.db
+
+!shared/models/yolo/best.pt
+!shared/models/densenet121/best.pt

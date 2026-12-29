@@ -1,0 +1,9 @@
+# Theme for the Streamlit app. Streamlit reads this file from the folder you run it in,
+# so keep it at the repo root and start the app from there.
+[theme]
+base = "dark"
+primaryColor = "#a855f7"
+backgroundColor = "#0d0a24"
+secondaryBackgroundColor = "#17123d"
+textColor = "#f1f5ff"
+font = "sans serif"
